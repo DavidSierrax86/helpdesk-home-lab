@@ -13,6 +13,7 @@ Oracle VirtualBox Version 7.2.22
 | Server 2025 | Server 2025 | 8 GB | 50 GB |
 
 ## Steps I took
+Server 2022 and Server 2025 setup
 1. Download and install Oracle VirtualBox.
 2. Download the ISO file for Windows Server 2022 and Server 2025 from Microsoft.
 3. Open Oracle VirtualBox and click "New".
@@ -29,6 +30,21 @@ Oracle VirtualBox Version 7.2.22
 14. Click input and select "Insert Ctrl+Alt+Del." Then type in the newly created password.
 15. Repeat steps 7-14 for the Server 2025 VM making sure to select the Server 2025 ISO file for step 9.
 16. Keep in mind that the server 2025 installer is slightly different from Server 2022.
+
+Windows 11 setup
+1. Download Windows 11 ISO from Microsoft.
+2. Open Oracle VirtualBox and click New.
+3. Name VM "Windows 11" and click Finish.
+4. Start the VM.
+5. The VM fails to boot and asks for an ISO. Select the Windows 11 ISO, then hit Mount and Retry Boot.
+6. Type in any key until the VM starts booting.
+7. Once Windows 11 Setup is running, select your language and hit Next. Then select your keyboard layout and click Next.
+8. Now select Install Windows 11, check the box that says "I agree everything will be deleted" and click Next.
+9. Click "I don't have a product key"
+10. Select Windows 11 Pro (screenshot)
+11. Accept Microsoft Software License Terms.
+12. Select the Unallocated Space partition and click Next.
+13. Now Click install and wait for Windows 11 to install.
 
 ## Problems and fixes
 None so far.
