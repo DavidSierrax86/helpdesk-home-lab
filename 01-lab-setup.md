@@ -28,3 +28,8 @@ Oracle VirtualBox Version 7.2.22
 14. Once Server 2022 installs and reboots, make a password.
 15. Click input and select "Insert Ctrl+Alt+Del." Then type in the newly created password.
 16. Repeat steps 8-15 for the Server 2025 VM making sure to select the Server 2025 ISO file for step 9
+
+## Problems and fixes
+None so far.
+
+## Screenshots
