@@ -34,3 +34,5 @@ None so far.
 
 ## Screenshots
 !VM List(screenshots/vm-list-servers.png)
+!Server 2022 Settings (screenshots/server-2022-settings.png)
+!Server 2025 Settings (screenshots/server-2025-settings.png)
